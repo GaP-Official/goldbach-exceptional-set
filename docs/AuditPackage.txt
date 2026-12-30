@@ -1,0 +1,10 @@
+'Conjectures.EmberEdisonNumberTheory.FrontierTwistedMangoldtPrefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdjacentPair.Projective.Stage.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdjacentPair.Shares.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdjacentPair.Long.geometric_of_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdjacentPair.Long.translation_of_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdjacentPair.Ord.ordinary_of_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdjacentPair.Walk.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.LinnikAdjacentBinaryExceptionCount' depends on axioms: [propext, Classical.choice, Quot.sound]

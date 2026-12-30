@@ -1,0 +1,37 @@
+GoldbachAllEven.interval :
+  ∃ T, ∀ X ≥ T, #({m ∈ Ico X (2 * X) | Even m ∧ ¬∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ m = p + q}) ^ 9 ≤ X
+GoldbachAllEven.block_saving :
+  ∃ β, 0 < β ∧ β < 1 / 9 ∧ ∀ᶠ (X : ℕ) in Filter.atTop, ↑(#(GoldbachAllEven.block X)) ≤ ↑X ^ β
+GoldbachAllEven.cumulative_saving :
+  ∃ b, 0 < b ∧ b < 1 / 9 ∧ ∀ᶠ (X : ℕ) in Filter.atTop, ↑(GoldbachAllEven.count X) ≤ ↑X ^ b
+GoldbachAllEven.simultaneous :
+  ∃ δ,
+    0 < δ ∧
+      δ < 1 / 9 ∧
+        ∃ T, ∀ X ≥ T, ↑(#(GoldbachAllEven.block X)) ≤ ↑X ^ (1 / 9 - δ) ∧ ↑(GoldbachAllEven.E X) ≤ ↑X ^ (1 / 9 - δ)
+GoldbachAllEven.E_saving :
+  ∃ δ, 0 < δ ∧ δ < 1 / 9 ∧ ∀ᶠ (X : ℕ) in Filter.atTop, ↑(GoldbachAllEven.E X) ≤ ↑X ^ (1 / 9 - δ)
+GoldbachAllEven.count_ninth : ∀ᶠ (X : ℕ) in Filter.atTop, GoldbachAllEven.count X ^ 9 ≤ X
+GoldbachAllEven.cumulative :
+  ∃ T, ∀ X ≥ T, #({m ∈ Icc 4 X | Even m ∧ ¬∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ m = p + q}) ^ 9 ≤ X
+GoldbachAllEven.E_littleO : (fun X => ↑(GoldbachAllEven.E X)) =o[Filter.atTop] fun X => ↑X ^ (1 / 9)
+GoldbachAllEven.E_bigO : (fun X => ↑(GoldbachAllEven.E X)) =O[Filter.atTop] fun X => ↑X ^ (1 / 9)
+GoldbachAllEven.E_real_littleO : (fun x => ↑(GoldbachAllEven.E ⌊x⌋₊)) =o[Filter.atTop] fun x => x ^ (1 / 9)
+GoldbachAllEven.E_real_bigO : (fun x => ↑(GoldbachAllEven.E ⌊x⌋₊)) =O[Filter.atTop] fun x => x ^ (1 / 9)
+'AdjacentPair.Walk.transfer_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.block_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.count_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.sum_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.joint_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.cumulative_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.count_ninth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.count_littleO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.E_littleO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.E_bigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.E_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.E_real_littleO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.E_real_bigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAllEven.recover_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
