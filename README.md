@@ -35,4 +35,11 @@ The recorded local axiom checks cover [17 declarations for the extension](docs/A
 
 **External analytic input.** Equation (2.9) in [§2.3 of the base argument](docs/adjacent.zh.md#sec-2) is the uniform twisted Mangoldt estimate provided by [FrontierTwistedMangoldtPrefix](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/fbbe8ff1e9d338b3da4d2b2267e1b6d7527f37da/lean/Conjectures/EmberEdisonNumberTheory/FrontierTwistedMangoldtPrefix.lean). Its dependency chain uses the upstream formalization of GRH for Dirichlet L-functions. We use that result as supplied by the pinned project. The extension adds no GRH hypothesis to its statement.
 
-Maintained by **GaP-Official**. See [methods, attribution and licensing](RIGHTS.md) for the role of AI, provenance of adapted proofs and permissions.
+## Citation and licenses
+
+Please use [CITATION.cff](CITATION.cff) to cite the software and include the commit you used. To cite either paper, use its title, credit **GaP-Official** and link to the version you consulted.
+
+- The original Lean code and Python verification tool are licensed under [Apache-2.0](LICENSE).
+- The [base paper](docs/adjacent.zh.md) and [extension paper](docs/all-even.zh.md) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Third-party material retains its existing terms. See [methods, attribution and rights](RIGHTS.md) for details, including the role of AI. Maintained by **GaP-Official**.

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+title: "A power saving for the binary Goldbach exceptional set"
+message: >-
+  Please cite this software when using the Lean proofs or verification tools.
+  Include the commit you used for reproducibility. For the papers, cite the
+  individual title and follow the attribution instructions in RIGHTS.md.
+authors:
+  - name: "GaP-Official"
+    website: "https://github.com/GaP-Official"
+repository-code: "https://github.com/GaP-Official/goldbach-exceptional-set"
+url: "https://github.com/GaP-Official/goldbach-exceptional-set"
+date-released: "2026-12-30"
+license: Apache-2.0
+abstract: >-
+  Lean 4 proofs of a common exponent strictly below one ninth for the
+  dyadic and cumulative counts of binary Goldbach exceptions. The repository
+  includes finite certificates, verification tools and two Chinese papers.
+keywords:
+  - binary Goldbach problem
+  - exceptional sets
+  - analytic number theory
+  - Lean 4
+  - formal verification

@@ -1,5 +1,9 @@
 # 全部二元哥德巴赫例外偶数的九次根界
 
+**GaP-Official** · [原文](https://github.com/GaP-Official/goldbach-exceptional-set/blob/main/docs/all-even.zh.md) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+除另有注明的第三方材料外，本文采用知识共享署名 4.0 国际许可协议。分享或改编时请保留署名、原文及许可链接，并注明所作修改。配套代码的许可与第三方来源见[说明](../RIGHTS.md)。
+
 [《相邻二元哥德巴赫例外集的九次根界》](adjacent.zh.md) 的补充证明
 
 ## 1. 结论及其依赖

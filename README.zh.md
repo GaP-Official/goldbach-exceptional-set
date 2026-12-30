@@ -37,4 +37,11 @@ $$
 
 **上游输入**　[原稿第 2.3 节](docs/adjacent.zh.md#sec-2) 的式 (2.9) 来自 [FrontierTwistedMangoldtPrefix](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/fbbe8ff1e9d338b3da4d2b2267e1b6d7527f37da/lean/Conjectures/EmberEdisonNumberTheory/FrontierTwistedMangoldtPrefix.lean)。该估计使用上游工程中关于 Dirichlet $L$ 函数的 GRH 形式化结果。推广沿用这个依赖，主定理的类型没有额外的 GRH 假设。
 
-维护者为 **GaP-Official**。AI 工具参与的环节、改写来源和许可范围见[来源与许可说明](RIGHTS.md)。
+## 引用与许可
+
+引用软件时，请使用 [CITATION.cff](CITATION.cff) 并注明所用的提交版本。引用论文时，请列出论文标题、署名 **GaP-Official**，并附上所阅版本的链接。
+
+- 原创 Lean 代码和 Python 核验工具采用 [Apache-2.0](LICENSE)。
+- [原题论文](docs/adjacent.zh.md)和[推广论文](docs/all-even.zh.md)采用 [知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。
+
+第三方材料保留原有许可。维护者为 **GaP-Official**。改写来源、许可范围与 AI 参与说明见[来源与许可](RIGHTS.md)。
